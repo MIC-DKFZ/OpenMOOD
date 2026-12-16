@@ -1,0 +1,53 @@
+{
+  "audit_date": "2026-12-10",
+  "sources": {
+    "nnFoundation": {
+      "paper": "arXiv:2609.26924 (Table 8: Overview of datasets used during pretraining, 125 datasets; Table 9: downstream datasets)",
+      "checkpoint_metadata": {
+        "small_primus.pth": {
+          "arch": "PrimusX (embed_dim=864, depth=16, patch=8^3, input_shape=192^3)",
+          "dataset_name": "Dataset805_Rocket_v4",
+          "trainer": "BaseEvaMAETrainer_BS96_192ps_2500ep_200wu_16_12_4_12_864_lr1e4_nolayerscale"
+        },
+        "small_resencL.pth": {
+          "arch": "ResEncL (input_shape=192^3)",
+          "dataset_name": "Dataset805_Rocket_v4",
+          "trainer": "BaseMAETrainer_BS8_ep2500_ps192_bs8_lr_1e2"
+        }
+      },
+      "benchmark_overlap": {
+        "mood_brain": {"direct_in_table8": false, "indirect_risk": "none"},
+        "mood_abdom": {"direct_in_table8": false, "indirect_risk": "none"},
+        "bhsd": {"direct_in_table8": false, "indirect_risk": "none (RSNA Hemorrhage is explicitly downstream Table 9/31)"},
+        "lidc": {"direct_in_table8": false, "indirect_risk": "low: LIDC-IDRI is explicitly downstream Table 22, but Table 8 includes rider_pilot (114 CT scans, LIDC precursor) and NLST (129,592 CT)"},
+        "autopet": {"direct_in_table8": false, "indirect_risk": "none (AutoPET FDG & AutoPET IV Task 2 are explicitly downstream Tables 30, 44)"},
+        "picai": {"direct_in_table8": false, "indirect_risk": "moderate: PI-CAI is explicitly downstream Table 46, but Table 8 includes prostatex (18,312 MR series, Radboudumc); RUMC is 61.5% of picai_v3 test (104 normal, 208 abnormal) while ZGT (40/80) + PCNN (25/50) = 38.5% have zero PROSTATEx overlap"},
+        "pants": {"direct_in_table8": false, "indirect_risk": "moderate-low: Table 8 includes ct_colonography (582 TCIA scans) which maps to 5.9% of PanTS test (16 normal, 15 abnormal, Mayo Clinic 15-site cohort), plus c4kc_kits (177), hcc_tace_seg (396), cptac_pda (910)"},
+        "ctrate": {"direct_in_table8": false, "indirect_risk": "none (CT-RATE is explicitly downstream classification & report-generation Table 9/31)"}
+      }
+    },
+    "SPECTRE": {
+      "paper": "arXiv:2511.17209 (Table 4: 8 public CT pretraining datasets totaling 229,619 reconstructions)",
+      "pretraining_datasets_table4": [
+        {"name": "NLST", "location": "Chest", "n_rec": 132985, "ssl": true, "vla": false},
+        {"name": "CT-RATE", "location": "Chest", "n_rec": 47149, "ssl": true, "vla": true},
+        {"name": "INSPECT", "location": "Chest", "n_rec": 23226, "ssl": true, "vla": true},
+        {"name": "Merlin", "location": "Abdomen", "n_rec": 15314, "ssl": true, "vla": true},
+        {"name": "AbdomenAtlas", "location": "Abdomen", "n_rec": 5195, "ssl": true, "vla": false},
+        {"name": "AMOS", "location": "Abdomen", "n_rec": 2450, "ssl": true, "vla": false},
+        {"name": "PANORAMA", "location": "Abdomen", "n_rec": 2238, "ssl": true, "vla": false},
+        {"name": "AbdomenCT-1K", "location": "Abdomen", "n_rec": 1062, "ssl": true, "vla": false}
+      ],
+      "benchmark_overlap": {
+        "mood_brain": {"direct_in_table4": false, "indirect_risk": "none (MRI)"},
+        "mood_abdom": {"direct_in_table4": false, "indirect_risk": "none"},
+        "bhsd": {"direct_in_table4": false, "indirect_risk": "none (zero head CT in SPECTRE Table 4)"},
+        "lidc": {"direct_in_table4": false, "indirect_risk": "none (not in Table 4)"},
+        "autopet": {"direct_in_table4": false, "indirect_risk": "none (not in Table 4)"},
+        "picai": {"direct_in_table4": false, "indirect_risk": "none (MRI)"},
+        "pants": {"direct_in_table4": false, "indirect_risk": "high (sub-cohort overlap): PanTS builds on AbdomenAtlas 3.0 while SPECTRE Table 4 includes AbdomenAtlas 1.0 Mini (5,195), AMOS (2,450; 24 norm + 24 abn = 9.2% of PanTS test via Guangdong + Longgang), PANORAMA (2,238), and AbdomenCT-1K (1,062). Non-Table-4 sites in PanTS test include University Hospital Tubingen / autoPET (40 norm + 38 abn = 14.9%) and University Hospital Basel / TotalSegmentator (22 norm + 22 abn = 8.4%, downstream Table 7 in SPECTRE). Stratified site-level AUROC evaluated in wsA_rebuttal_audits."},
+        "ctrate": {"direct_in_table4": true, "indirect_risk": "direct (47,149 CT-RATE reconstructions in SSL + VLA; explicitly disclosed in paper)"}
+      }
+    }
+  }
+}

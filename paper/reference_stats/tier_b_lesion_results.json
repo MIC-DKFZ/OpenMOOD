@@ -1,0 +1,956 @@
+{
+  "elapsed_s": 2381.0,
+  "prevalence_calibrated_summary": {
+    "bhsd": {
+      "manytasks3d": {
+        "auroc_fg": 0.909125342346017,
+        "auroc_raw": 0.9010838529223238,
+        "vap_exact": 0.5193948706371022,
+        "vap_cal_pi002": 0.5067431087264883,
+        "vap_cal_pi010": 0.6861822046164339,
+        "n_lesions": 988,
+        "mean_lesion_norm_pct": 0.21587291776122627,
+        "lesion_hit_rate_90spec": 0.12651821862348178,
+        "lesion_hit_rate_1fp": 0.14271255060728744
+      },
+      "patchcore3d_sp": {
+        "auroc_fg": 0.690344385525319,
+        "auroc_raw": 0.6806712895518909,
+        "vap_exact": 0.060815053740431356,
+        "vap_cal_pi002": 0.055352372779519876,
+        "vap_cal_pi010": 0.20139461642464507,
+        "n_lesions": 988,
+        "mean_lesion_norm_pct": 0.05135673888184936,
+        "lesion_hit_rate_90spec": 0.010121457489878543,
+        "lesion_hit_rate_1fp": 0.013157894736842105
+      },
+      "padim3d_sp": {
+        "auroc_fg": 0.7051453877979139,
+        "auroc_raw": 0.7054950177728571,
+        "vap_exact": 0.0214221702783652,
+        "vap_cal_pi002": 0.019330209714909015,
+        "vap_cal_pi010": 0.08887207652940585,
+        "n_lesions": 988,
+        "mean_lesion_norm_pct": 0.09575207837562197,
+        "lesion_hit_rate_90spec": 0.0,
+        "lesion_hit_rate_1fp": 0.0
+      }
+    },
+    "lidc": {
+      "manytasks3d": {
+        "auroc_fg": 0.6286872384937239,
+        "auroc_raw": 0.6267259414225941,
+        "vap_exact": 0.0032007804204676636,
+        "vap_cal_pi002": 0.09351991106035795,
+        "vap_cal_pi010": 0.28587942018958207,
+        "n_lesions": 404,
+        "mean_lesion_norm_pct": 0.06590346534653466,
+        "lesion_hit_rate_90spec": 0.027227722772277228,
+        "lesion_hit_rate_1fp": 0.007425742574257425
+      },
+      "patchcore3d_sp": {
+        "auroc_fg": 0.6529811715481172,
+        "auroc_raw": 0.6561192468619249,
+        "vap_exact": 0.010232191031620947,
+        "vap_cal_pi002": 0.23017145643376358,
+        "vap_cal_pi010": 0.5110874459820405,
+        "n_lesions": 404,
+        "mean_lesion_norm_pct": 0.2004641089108911,
+        "lesion_hit_rate_90spec": 0.08168316831683169,
+        "lesion_hit_rate_1fp": 0.07920792079207921
+      },
+      "padim3d_sp": {
+        "auroc_fg": 0.5405334728033473,
+        "auroc_raw": 0.5331066945606695,
+        "vap_exact": 0.0009968331564941498,
+        "vap_cal_pi002": 0.0340710856810767,
+        "vap_cal_pi010": 0.14803090770294544,
+        "n_lesions": 404,
+        "mean_lesion_norm_pct": 0.11871905940594057,
+        "lesion_hit_rate_90spec": 0.0,
+        "lesion_hit_rate_1fp": 0.0
+      }
+    },
+    "autopet": {
+      "manytasks3d": {
+        "auroc_fg": 0.58219723183391,
+        "auroc_raw": 0.5785813148788927,
+        "vap_exact": 0.028178061122588798,
+        "vap_cal_pi002": 0.0431365192521148,
+        "vap_cal_pi010": 0.1691047676479251,
+        "n_lesions": 4333,
+        "mean_lesion_norm_pct": 0.05131317793676436,
+        "lesion_hit_rate_90spec": 0.005077313639510732,
+        "lesion_hit_rate_1fp": 0.0027694438033694898
+      },
+      "patchcore3d_sp": {
+        "auroc_fg": 0.5825259515570934,
+        "auroc_raw": 0.5774048442906574,
+        "vap_exact": 0.03398331015824945,
+        "vap_cal_pi002": 0.05079156489723373,
+        "vap_cal_pi010": 0.17937380151829757,
+        "n_lesions": 4333,
+        "mean_lesion_norm_pct": 0.0701730902377106,
+        "lesion_hit_rate_90spec": 0.004846526655896607,
+        "lesion_hit_rate_1fp": 0.00830833141010847
+      },
+      "padim3d_sp": {
+        "auroc_fg": 0.4835986159169551,
+        "auroc_raw": 0.4826643598615917,
+        "vap_exact": 0.005753859019831173,
+        "vap_cal_pi002": 0.009025294145511606,
+        "vap_cal_pi010": 0.04378306628801239,
+        "n_lesions": 4333,
+        "mean_lesion_norm_pct": 0.04876759750750058,
+        "lesion_hit_rate_90spec": 0.00023078698361412417,
+        "lesion_hit_rate_1fp": 0.00023078698361412417
+      }
+    },
+    "picai": {
+      "manytasks3d": {
+        "auroc_fg": 0.5290518539266833,
+        "auroc_raw": 0.5427068379958685,
+        "vap_exact": 0.029817127042694184,
+        "vap_cal_pi002": 0.029405367930273596,
+        "vap_cal_pi010": 0.13138847933963269,
+        "n_lesions": 368,
+        "mean_lesion_norm_pct": 0.03278556727553384,
+        "lesion_hit_rate_90spec": 0.002717391304347826,
+        "lesion_hit_rate_1fp": 0.0625
+      },
+      "patchcore3d_sp": {
+        "auroc_fg": 0.5184167221035677,
+        "auroc_raw": 0.5294982668674066,
+        "vap_exact": 0.006293862734143863,
+        "vap_cal_pi002": 0.006204645820043569,
+        "vap_cal_pi010": 0.030503862905202576,
+        "n_lesions": 368,
+        "mean_lesion_norm_pct": 0.03789876511448418,
+        "lesion_hit_rate_90spec": 0.008152173913043478,
+        "lesion_hit_rate_1fp": 0.01358695652173913
+      },
+      "padim3d_sp": {
+        "auroc_fg": 0.5756100976856553,
+        "auroc_raw": 0.5712159938377508,
+        "vap_exact": 0.011814200266699321,
+        "vap_cal_pi002": 0.011647708947678605,
+        "vap_cal_pi010": 0.05598679022053947,
+        "n_lesions": 368,
+        "mean_lesion_norm_pct": 0.08242217648572163,
+        "lesion_hit_rate_90spec": 0.002717391304347826,
+        "lesion_hit_rate_1fp": 0.005434782608695652
+      }
+    },
+    "pants": {
+      "manytasks3d": {
+        "auroc_fg": 0.5470493247210805,
+        "auroc_raw": 0.5599089841456253,
+        "vap_exact": 0.00275022095024308,
+        "vap_cal_pi002": 0.014863361129250009,
+        "vap_cal_pi010": 0.07042539274641137,
+        "n_lesions": 310,
+        "mean_lesion_norm_pct": 0.08531149963063285,
+        "lesion_hit_rate_90spec": 0.00967741935483871,
+        "lesion_hit_rate_1fp": 0.012903225806451613
+      },
+      "patchcore3d_sp": {
+        "auroc_fg": 0.531283029947152,
+        "auroc_raw": 0.5276277157956547,
+        "vap_exact": 0.002815184710042271,
+        "vap_cal_pi002": 0.015198196061996974,
+        "vap_cal_pi010": 0.07168122257059485,
+        "n_lesions": 310,
+        "mean_lesion_norm_pct": 0.05579906426988426,
+        "lesion_hit_rate_90spec": 0.0,
+        "lesion_hit_rate_1fp": 0.0064516129032258064
+      },
+      "padim3d_sp": {
+        "auroc_fg": 0.49283617146212566,
+        "auroc_raw": 0.49251321197886083,
+        "vap_exact": 0.000939455808581868,
+        "vap_cal_pi002": 0.005121040977208438,
+        "vap_cal_pi010": 0.0252602292376033,
+        "n_lesions": 310,
+        "mean_lesion_norm_pct": 0.012878601329721743,
+        "lesion_hit_rate_90spec": 0.0064516129032258064,
+        "lesion_hit_rate_1fp": 0.0
+      }
+    },
+    "ctrate": {
+      "manytasks3d": {
+        "auroc_fg": 0.5839647711308332,
+        "auroc_raw": 0.5669907075676621,
+        "vap_exact": 0.16970566720188185,
+        "vap_cal_pi002": 0.2669826199446679,
+        "vap_cal_pi010": 0.42305453425617084,
+        "n_lesions": 1608,
+        "mean_lesion_norm_pct": 0.13359124803535766,
+        "lesion_hit_rate_90spec": 0.07151741293532338,
+        "lesion_hit_rate_1fp": 0.07213930348258707
+      },
+      "patchcore3d_sp": {
+        "auroc_fg": 0.6054073267471973,
+        "auroc_raw": 0.6068234776377927,
+        "vap_exact": 0.21992705625507786,
+        "vap_cal_pi002": 0.414936592020659,
+        "vap_cal_pi010": 0.6812892367966155,
+        "n_lesions": 1608,
+        "mean_lesion_norm_pct": 0.20728601647345218,
+        "lesion_hit_rate_90spec": 0.11753731343283583,
+        "lesion_hit_rate_1fp": 0.11256218905472637
+      },
+      "padim3d_sp": {
+        "auroc_fg": 0.5287264233444857,
+        "auroc_raw": 0.5212281582703776,
+        "vap_exact": 0.015258993566321169,
+        "vap_cal_pi002": 0.05016332265727064,
+        "vap_cal_pi010": 0.20233595299666884,
+        "n_lesions": 1608,
+        "mean_lesion_norm_pct": 0.049222415239715905,
+        "lesion_hit_rate_90spec": 0.0,
+        "lesion_hit_rate_1fp": 0.0
+      }
+    }
+  },
+  "lesion_mixed_models": {
+    "manytasks3d": {
+      "n_lesions_total": 8010,
+      "lmm_norm_pct_vs_logvox_loges": {
+        "predictors": [
+          "intercept",
+          "z_log10_voxels",
+          "z_log1p_contrast_es"
+        ],
+        "beta": [
+          0.04420092221469967,
+          0.12210789790787446,
+          0.010582870421944396
+        ],
+        "se": [
+          0.05364974880344382,
+          0.002680286381336111,
+          0.002634332749511794
+        ],
+        "z": [
+          0.8238793880776265,
+          45.557780227575606,
+          4.017286891303181
+        ],
+        "p": [
+          0.41000809322930554,
+          0.0,
+          5.88720344464866e-05
+        ],
+        "sigma2_resid": 0.042910922585912836,
+        "tau2_cohort": 0.017187478907225096,
+        "icc_cohort": 0.2859889527874976,
+        "r2_marginal": 0.1954850765167034,
+        "r2_conditional": 0.42556745698560516
+      },
+      "lmm_norm_pct_vs_logml_loges": {
+        "predictors": [
+          "intercept",
+          "z_log10_ml",
+          "z_log1p_contrast_es"
+        ],
+        "beta": [
+          0.10683166355417095,
+          0.11847463643713789,
+          0.010608547354122332
+        ],
+        "se": [
+          0.04380372704604093,
+          0.002600104831130467,
+          0.002633397095287131
+        ],
+        "z": [
+          2.438871547206087,
+          45.565330681543244,
+          4.028464743546637
+        ],
+        "p": [
+          0.014733204301043204,
+          0.0,
+          5.61422780004513e-05
+        ],
+        "sigma2_resid": 0.0429108555474607,
+        "tau2_cohort": 0.01143850288765564,
+        "icc_cohort": 0.2104625190987529,
+        "r2_marginal": 0.19930861827487675,
+        "r2_conditional": 0.36782414349340736
+      },
+      "logit_hit90spec_or_per_sd": {
+        "or_log10_voxels": 7.9298487544792176,
+        "or_log1p_contrast_es": 1.929358560042911,
+        "beta_log10_voxels": 2.0706339628897426,
+        "beta_log1p_contrast_es": 0.6571875953661529
+      },
+      "logit_hit1fp_or_per_sd": {
+        "or_log10_voxels": 8.291759981880102,
+        "or_log1p_contrast_es": 2.0101329575666442,
+        "beta_log10_voxels": 2.1152622484093127,
+        "beta_log1p_contrast_es": 0.6982008679264056
+      },
+      "per_cohort_spearman": {
+        "autopet": {
+          "n": 4333,
+          "rho_vol": 0.2346659641564353,
+          "p_vol": 2.7622225759430966e-55,
+          "rho_es": -0.023113487031050768,
+          "p_es": 0.12820421236196117,
+          "partial_rho_vol_given_es": 0.23400626640826167,
+          "partial_p_vol": 1.7016606081819614e-56,
+          "partial_rho_es_given_vol": -0.014394713062227647,
+          "partial_p_es": 0.3434810168088165,
+          "hit_rate_90spec": 0.005077313639510732
+        },
+        "bhsd": {
+          "n": 987,
+          "rho_vol": 0.5502100146063752,
+          "p_vol": 3.4532902657716197e-79,
+          "rho_es": 0.26564149001097825,
+          "p_es": 2.1036717620038278e-17,
+          "partial_rho_vol_given_es": 0.5427594618333113,
+          "partial_p_vol": 2.3007692379186474e-91,
+          "partial_rho_es_given_vol": 0.24435787426823716,
+          "partial_p_es": 2.6827509896279273e-15,
+          "hit_rate_90spec": 0.12664640324214793
+        },
+        "ctrate": {
+          "n": 1608,
+          "rho_vol": 0.5332253876139209,
+          "p_vol": 8.056277493401746e-119,
+          "rho_es": -0.07517914405606048,
+          "p_es": 0.002556272068406815,
+          "partial_rho_vol_given_es": 0.5402120890001899,
+          "partial_p_vol": 7.4031364361981005e-146,
+          "partial_rho_es_given_vol": 0.1267756209933494,
+          "partial_p_es": 3.0512226129345945e-07,
+          "hit_rate_90spec": 0.07151741293532338
+        },
+        "lidc": {
+          "n": 404,
+          "rho_vol": 0.3721814633567364,
+          "p_vol": 1.015633949544573e-14,
+          "rho_es": -0.09748377339460079,
+          "p_es": 0.05023070267569648,
+          "partial_rho_vol_given_es": 0.36867234265706744,
+          "partial_p_vol": 1.9877951830740834e-15,
+          "partial_rho_es_given_vol": -0.08070936167653713,
+          "partial_p_es": 0.10491183388604888,
+          "hit_rate_90spec": 0.027227722772277228
+        },
+        "pants": {
+          "n": 310,
+          "rho_vol": 0.27851767214509515,
+          "p_vol": 6.262453632787541e-07,
+          "rho_es": -0.01240376086670448,
+          "p_es": 0.8278055626392822,
+          "partial_rho_vol_given_es": 0.27934947101022695,
+          "partial_p_vol": 3.441075207050973e-07,
+          "partial_rho_es_given_vol": -0.025628739358126765,
+          "partial_p_es": 0.6532878644604887,
+          "hit_rate_90spec": 0.00967741935483871
+        },
+        "picai": {
+          "n": 368,
+          "rho_vol": 0.4023368213224064,
+          "p_vol": 9.438875006687425e-16,
+          "rho_es": -0.17227370350839297,
+          "p_es": 0.0009054033421999971,
+          "partial_rho_vol_given_es": 0.3747510620048256,
+          "partial_p_vol": 1.1418340599893109e-14,
+          "partial_rho_es_given_vol": -0.06971729383677941,
+          "partial_p_es": 0.18181225756433494,
+          "hit_rate_90spec": 0.002717391304347826
+        }
+      }
+    },
+    "patchcore3d_sp": {
+      "n_lesions_total": 8010,
+      "lmm_norm_pct_vs_logvox_loges": {
+        "predictors": [
+          "intercept",
+          "z_log10_voxels",
+          "z_log1p_contrast_es"
+        ],
+        "beta": [
+          0.06215028948156732,
+          0.09686573556554305,
+          0.00284869368199515
+        ],
+        "se": [
+          0.05869093411403041,
+          0.0027632797858652153,
+          0.0027159126794856973
+        ],
+        "z": [
+          1.058941903374987,
+          35.05462460263077,
+          1.0488900116385909
+        ],
+        "p": [
+          0.2896262389875637,
+          3.3152265556673414e-269,
+          0.29422874315722425
+        ],
+        "sigma2_resid": 0.045603141164038796,
+        "tau2_cohort": 0.02058027347781162,
+        "icc_cohort": 0.3109581696438777,
+        "r2_marginal": 0.1232238237107479,
+        "r2_conditional": 0.3958645386770116
+      },
+      "lmm_norm_pct_vs_logml_loges": {
+        "predictors": [
+          "intercept",
+          "z_log10_ml",
+          "z_log1p_contrast_es"
+        ],
+        "beta": [
+          0.11182427738097481,
+          0.09399308901280311,
+          0.002897791790604022
+        ],
+        "se": [
+          0.04944961484986616,
+          0.0026805732174439963,
+          0.002715204269003395
+        ],
+        "z": [
+          2.261378126411787,
+          35.064548284351,
+          1.067246329745808
+        ],
+        "p": [
+          0.023735852072424197,
+          2.340403133007964e-269,
+          0.2858606166564015
+        ],
+        "sigma2_resid": 0.04560312631733001,
+        "tau2_cohort": 0.014592805748837251,
+        "icc_cohort": 0.24242179243602152,
+        "r2_marginal": 0.12638791382752687,
+        "r2_conditional": 0.33817052165122985
+      },
+      "logit_hit90spec_or_per_sd": {
+        "or_log10_voxels": 11.199720095963608,
+        "or_log1p_contrast_es": 2.1653120111457853,
+        "beta_log10_voxels": 2.415888786556937,
+        "beta_log1p_contrast_es": 0.7725644670734119
+      },
+      "logit_hit1fp_or_per_sd": {
+        "or_log10_voxels": 9.548763009934726,
+        "or_log1p_contrast_es": 1.8946726379477699,
+        "beta_log10_voxels": 2.2564116183476686,
+        "beta_log1p_contrast_es": 0.6390460731879761
+      },
+      "per_cohort_spearman": {
+        "autopet": {
+          "n": 4333,
+          "rho_vol": 0.09361758253950409,
+          "p_vol": 6.649435325073916e-10,
+          "rho_es": -0.0647717154985018,
+          "p_es": 1.982230297738464e-05,
+          "partial_rho_vol_given_es": 0.09135807150232204,
+          "partial_p_vol": 1.5714534838469647e-09,
+          "partial_rho_es_given_vol": -0.0614450496782926,
+          "partial_p_es": 5.101955556194367e-05,
+          "hit_rate_90spec": 0.004846526655896607
+        },
+        "bhsd": {
+          "n": 987,
+          "rho_vol": 0.4738233310572308,
+          "p_vol": 2.211403902145647e-56,
+          "rho_es": 0.2765458587231984,
+          "p_es": 8.730568793319034e-19,
+          "partial_rho_vol_given_es": 0.4631757714875783,
+          "partial_p_vol": 2.1185447560037028e-60,
+          "partial_rho_es_given_vol": 0.25415827642248323,
+          "partial_p_es": 1.6749323605687398e-16,
+          "hit_rate_90spec": 0.010131712259371834
+        },
+        "ctrate": {
+          "n": 1608,
+          "rho_vol": 0.5254672888904591,
+          "p_vol": 7.798293163230687e-115,
+          "rho_es": -0.08831221875011372,
+          "p_es": 0.00039189264066804517,
+          "partial_rho_vol_given_es": 0.527921489285286,
+          "partial_p_vol": 6.927953920807275e-137,
+          "partial_rho_es_given_vol": 0.10650127856330081,
+          "partial_p_es": 1.7778407847009452e-05,
+          "hit_rate_90spec": 0.11753731343283583
+        },
+        "lidc": {
+          "n": 404,
+          "rho_vol": 0.6313544023899222,
+          "p_vol": 2.560402646450592e-46,
+          "rho_es": 0.06435296344344385,
+          "p_es": 0.19676989873895412,
+          "partial_rho_vol_given_es": 0.6377897254675282,
+          "partial_p_vol": 9.384672712126693e-62,
+          "partial_rho_es_given_vol": 0.13291281844523334,
+          "partial_p_es": 0.007244245852731651,
+          "hit_rate_90spec": 0.08168316831683169
+        },
+        "pants": {
+          "n": 310,
+          "rho_vol": 0.3657764305765562,
+          "p_vol": 3.014679240819987e-11,
+          "rho_es": -0.029825421143645166,
+          "p_es": 0.6008867655665269,
+          "partial_rho_vol_given_es": 0.36759699679589825,
+          "partial_p_vol": 4.337547707810599e-12,
+          "partial_rho_es_given_vol": -0.04929061155509802,
+          "partial_p_es": 0.38720767742331597,
+          "hit_rate_90spec": 0.0
+        },
+        "picai": {
+          "n": 368,
+          "rho_vol": 0.3895042775225521,
+          "p_vol": 8.836988066548272e-15,
+          "rho_es": -0.1748057670857593,
+          "p_es": 0.0007573890215979161,
+          "partial_rho_vol_given_es": 0.3606246356209608,
+          "partial_p_vol": 1.504359363859784e-13,
+          "partial_rho_es_given_vol": -0.07615456960639921,
+          "partial_p_es": 0.14451876413528542,
+          "hit_rate_90spec": 0.008152173913043478
+        }
+      }
+    },
+    "padim3d_sp": {
+      "n_lesions_total": 8010,
+      "lmm_norm_pct_vs_logvox_loges": {
+        "predictors": [
+          "intercept",
+          "z_log10_voxels",
+          "z_log1p_contrast_es"
+        ],
+        "beta": [
+          0.04333614330602642,
+          0.05486358410090287,
+          0.011314160953744098
+        ],
+        "se": [
+          0.022372713965033708,
+          0.0015924537982687445,
+          0.001565102205262747
+        ],
+        "z": [
+          1.9370087765729467,
+          34.452229735360916,
+          7.229023712125365
+        ],
+        "p": [
+          0.05274427053470842,
+          4.1697309511217396e-260,
+          4.864784959372259e-13
+        ],
+        "sigma2_resid": 0.015166840839572373,
+        "tau2_cohort": 0.002974215149222292,
+        "icc_cohort": 0.163949394735312,
+        "r2_marginal": 0.13932288840682758,
+        "r2_conditional": 0.28043037991506475
+      },
+      "lmm_norm_pct_vs_logml_loges": {
+        "predictors": [
+          "intercept",
+          "z_log10_ml",
+          "z_log1p_contrast_es"
+        ],
+        "beta": [
+          0.07140046835064141,
+          0.05325175713013948,
+          0.01130314306057936
+        ],
+        "se": [
+          0.021823301086867523,
+          0.0015455948795629196,
+          0.0015649326190325162
+        ],
+        "z": [
+          3.2717538041761998,
+          34.45389075382975,
+          7.222766605483161
+        ],
+        "p": [
+          0.0010688260558178017,
+          3.937618953364998e-260,
+          5.094040173991679e-13
+        ],
+        "sigma2_resid": 0.015166821585355972,
+        "tau2_cohort": 0.002831379901055017,
+        "icc_cohort": 0.15731460186134524,
+        "r2_marginal": 0.12903808448248746,
+        "r2_conditional": 0.26605311145851956
+      },
+      "logit_hit90spec_or_per_sd": {
+        "or_log10_voxels": 3.37451692803059,
+        "or_log1p_contrast_es": 2.696198078533419,
+        "beta_log10_voxels": 1.2162521816446878,
+        "beta_log1p_contrast_es": 0.9918426616172844
+      },
+      "logit_hit1fp_or_per_sd": {
+        "or_log10_voxels": 2.001436633142723,
+        "or_log1p_contrast_es": 0.21186524621850342,
+        "beta_log10_voxels": 0.6938652392654374,
+        "beta_log1p_contrast_es": -1.5518048374539772
+      },
+      "per_cohort_spearman": {
+        "autopet": {
+          "n": 4333,
+          "rho_vol": 0.11818046964019147,
+          "p_vol": 5.978060708759398e-15,
+          "rho_es": -0.026930529724749047,
+          "p_es": 0.07630723358360356,
+          "partial_rho_vol_given_es": 0.11726385755763576,
+          "partial_p_vol": 7.855514369768334e-15,
+          "partial_rho_es_given_vol": -0.02250653692871805,
+          "partial_p_es": 0.1385088212629818,
+          "hit_rate_90spec": 0.00023078698361412417
+        },
+        "bhsd": {
+          "n": 987,
+          "rho_vol": 0.4337140305489006,
+          "p_vol": 1.563004638883715e-46,
+          "rho_es": 0.2567901605104163,
+          "p_es": 2.505035926559919e-16,
+          "partial_rho_vol_given_es": 0.4211344557537102,
+          "partial_p_vol": 4.686621951449309e-48,
+          "partial_rho_es_given_vol": 0.23145073028750757,
+          "partial_p_es": 8.459326692063806e-14,
+          "hit_rate_90spec": 0.0
+        },
+        "ctrate": {
+          "n": 1608,
+          "rho_vol": 0.4879312695527916,
+          "p_vol": 6.087178474217202e-97,
+          "rho_es": -0.04552640676979786,
+          "p_es": 0.06798142797877309,
+          "partial_rho_vol_given_es": 0.5016014241264014,
+          "partial_p_vol": 2.3194421361144538e-119,
+          "partial_rho_es_given_vol": 0.1406758758043205,
+          "partial_p_es": 1.2524571364007972e-08,
+          "hit_rate_90spec": 0.0
+        },
+        "lidc": {
+          "n": 404,
+          "rho_vol": 0.6110872301412553,
+          "p_vol": 1.0066796150896456e-42,
+          "rho_es": 0.09634156579981924,
+          "p_es": 0.05299710239518458,
+          "partial_rho_vol_given_es": 0.6210071517666454,
+          "partial_p_vol": 1.0938946311566072e-56,
+          "partial_rho_es_given_vol": 0.16913667669104168,
+          "partial_p_es": 0.0005893478623920676,
+          "hit_rate_90spec": 0.0
+        },
+        "pants": {
+          "n": 310,
+          "rho_vol": 0.18361646303994503,
+          "p_vol": 0.0011642561380188923,
+          "rho_es": -0.00861237813041825,
+          "p_es": 0.8799545827889275,
+          "partial_rho_vol_given_es": 0.18417655469834038,
+          "partial_p_vol": 0.0010263617085746178,
+          "partial_rho_es_given_vol": -0.016951182579076192,
+          "partial_p_es": 0.7664272726316788,
+          "hit_rate_90spec": 0.0064516129032258064
+        },
+        "picai": {
+          "n": 368,
+          "rho_vol": 0.3632891117026074,
+          "p_vol": 6.356834876039489e-13,
+          "rho_es": -0.06818405221049884,
+          "p_es": 0.19187028482810514,
+          "partial_rho_vol_given_es": 0.3592159956728207,
+          "partial_p_vol": 1.928889701692454e-13,
+          "partial_rho_es_given_vol": 0.03570058683079881,
+          "partial_p_es": 0.4949267476537179,
+          "hit_rate_90spec": 0.002717391304347826
+        }
+      }
+    }
+  },
+  "qualitative_meta": {
+    "bhsd": {
+      "abn_case": {
+        "file": "ID_2872834a_ID_542e9d00da.npy",
+        "cat": "abnormal/epidural",
+        "z": 30,
+        "voxels": 2811,
+        "es": 1.8520905421941913
+      },
+      "norm_thresholds": {
+        "manytasks3d": {
+          "thr_90spec_scan": 0.439453125,
+          "thr_1fp_peak": 0.357421875,
+          "vox_q99_norm_med": 0.0322265625,
+          "vox_q999_norm_med": 0.0732421875
+        },
+        "patchcore3d_sp": {
+          "thr_90spec_scan": 22.954788208007812,
+          "thr_1fp_peak": 22.525957107543945,
+          "vox_q99_norm_med": 17.895296096801758,
+          "vox_q999_norm_med": 19.121719360351562
+        },
+        "padim3d_sp": {
+          "thr_90spec_scan": 268.7892761230469,
+          "thr_1fp_peak": 310.72625732421875,
+          "vox_q99_norm_med": 112.35205841064453,
+          "vox_q999_norm_med": 132.48260498046875
+        }
+      }
+    },
+    "lidc": {
+      "abn_case": {
+        "file": "lidc_0021a_R.npy",
+        "cat": "abnormal/medium_nodule",
+        "z": 102,
+        "voxels": 47,
+        "es": 9.545969878181143
+      },
+      "norm_thresholds": {
+        "manytasks3d": {
+          "thr_90spec_scan": 0.23095703125000028,
+          "thr_1fp_peak": 0.33203125,
+          "vox_q99_norm_med": 0.0426025390625,
+          "vox_q999_norm_med": 0.066650390625
+        },
+        "patchcore3d_sp": {
+          "thr_90spec_scan": 32.64593696594238,
+          "thr_1fp_peak": 32.686824798583984,
+          "vox_q99_norm_med": 27.77854347229004,
+          "vox_q999_norm_med": 29.075721740722656
+        },
+        "padim3d_sp": {
+          "thr_90spec_scan": 313.77738647460944,
+          "thr_1fp_peak": 351.8608703613281,
+          "vox_q99_norm_med": 152.7310333251953,
+          "vox_q999_norm_med": 171.45220947265625
+        }
+      }
+    },
+    "autopet": {
+      "abn_case": {
+        "file": "f5c9b0de6c.npy",
+        "cat": "abnormal/large_burden",
+        "z": 56,
+        "voxels": 2909,
+        "es": 0.6625475165904695
+      },
+      "norm_thresholds": {
+        "manytasks3d": {
+          "thr_90spec_scan": 0.361328125,
+          "thr_1fp_peak": 0.384765625,
+          "vox_q99_norm_med": 0.07470703125,
+          "vox_q999_norm_med": 0.126953125
+        },
+        "patchcore3d_sp": {
+          "thr_90spec_scan": 26.825712966918946,
+          "thr_1fp_peak": 26.43013572692871,
+          "vox_q99_norm_med": 23.087103843688965,
+          "vox_q999_norm_med": 24.013751983642578
+        },
+        "padim3d_sp": {
+          "thr_90spec_scan": 284.22763671875003,
+          "thr_1fp_peak": 325.2026672363281,
+          "vox_q99_norm_med": 131.10053253173828,
+          "vox_q999_norm_med": 153.89798736572266
+        }
+      }
+    },
+    "picai": {
+      "abn_case": {
+        "file": "10679_1000695.npy",
+        "cat": "abnormal/isup2",
+        "z": 66,
+        "voxels": 1090,
+        "es": 0.7244219287012804
+      },
+      "norm_thresholds": {
+        "manytasks3d": {
+          "thr_90spec_scan": 0.11083984375,
+          "thr_1fp_peak": 0.10302734375,
+          "vox_q99_norm_med": 0.06103515625,
+          "vox_q999_norm_med": 0.0740668922662735
+        },
+        "patchcore3d_sp": {
+          "thr_90spec_scan": 23.191154861450197,
+          "thr_1fp_peak": 22.62871551513672,
+          "vox_q99_norm_med": 20.40970802307129,
+          "vox_q999_norm_med": 21.207843780517578
+        },
+        "padim3d_sp": {
+          "thr_90spec_scan": 124.52559814453126,
+          "thr_1fp_peak": 123.2370376586914,
+          "vox_q99_norm_med": 95.82133483886719,
+          "vox_q999_norm_med": 102.06529235839844
+        }
+      }
+    },
+    "pants": {
+      "abn_case": {
+        "file": "PanTS_00000049.npy",
+        "cat": "abnormal/large_tumor",
+        "z": 87,
+        "voxels": 1508,
+        "es": 0.32966084880602653
+      },
+      "norm_thresholds": {
+        "manytasks3d": {
+          "thr_90spec_scan": 0.2185546875,
+          "thr_1fp_peak": 0.21484375,
+          "vox_q99_norm_med": 0.0712890625,
+          "vox_q999_norm_med": 0.09326171875
+        },
+        "patchcore3d_sp": {
+          "thr_90spec_scan": 29.149794578552246,
+          "thr_1fp_peak": 28.8032169342041,
+          "vox_q99_norm_med": 26.070159912109375,
+          "vox_q999_norm_med": 26.8282470703125
+        },
+        "padim3d_sp": {
+          "thr_90spec_scan": 71.39625778198243,
+          "thr_1fp_peak": 73.98511505126953,
+          "vox_q99_norm_med": 51.930402755737305,
+          "vox_q999_norm_med": 56.22978973388672
+        }
+      }
+    },
+    "ctrate": {
+      "abn_case": {
+        "file": "train_18479_a_2.npy",
+        "cat": "abnormal/consolidation",
+        "z": 36,
+        "voxels": 5526,
+        "es": 1.0550296593745039
+      },
+      "norm_thresholds": {
+        "manytasks3d": {
+          "thr_90spec_scan": 0.287109375,
+          "thr_1fp_peak": 0.28515625,
+          "vox_q99_norm_med": 0.023193359375,
+          "vox_q999_norm_med": 0.048828125
+        },
+        "patchcore3d_sp": {
+          "thr_90spec_scan": 29.242799758911133,
+          "thr_1fp_peak": 29.31893539428711,
+          "vox_q99_norm_med": 24.615236282348633,
+          "vox_q999_norm_med": 25.696075439453125
+        },
+        "padim3d_sp": {
+          "thr_90spec_scan": 110.96431732177734,
+          "thr_1fp_peak": 131.4431915283203,
+          "vox_q99_norm_med": 41.31395721435547,
+          "vox_q999_norm_med": 49.262916564941406
+        }
+      }
+    }
+  },
+  "top_normal_fps": {
+    "bhsd": {
+      "manytasks3d": {
+        "file": "ID_046b584b_ID_1bf1695bb4.npy",
+        "fg_score": 0.79296875,
+        "thr_90spec": 0.439453125
+      },
+      "patchcore3d_sp": {
+        "file": "ID_ffeabb7c_ID_c73e7b76c3.npy",
+        "fg_score": 26.233173370361328,
+        "thr_90spec": 22.954788208007812
+      },
+      "padim3d_sp": {
+        "file": "ID_79bc9ec0_ID_06696b448a.npy",
+        "fg_score": 960.2567138671875,
+        "thr_90spec": 268.7892761230469
+      }
+    },
+    "lidc": {
+      "manytasks3d": {
+        "file": "lidc_0176a_L.npy",
+        "fg_score": 0.6015625,
+        "thr_90spec": 0.23095703125000028
+      },
+      "patchcore3d_sp": {
+        "file": "lidc_0697a_L.npy",
+        "fg_score": 35.73453903198242,
+        "thr_90spec": 32.64593696594238
+      },
+      "padim3d_sp": {
+        "file": "lidc_0274a_L.npy",
+        "fg_score": 469.9124755859375,
+        "thr_90spec": 313.77738647460944
+      }
+    },
+    "autopet": {
+      "manytasks3d": {
+        "file": "2ad62beb52.npy",
+        "fg_score": 0.578125,
+        "thr_90spec": 0.361328125
+      },
+      "patchcore3d_sp": {
+        "file": "ebaa30ba2e.npy",
+        "fg_score": 28.162464141845703,
+        "thr_90spec": 26.825712966918946
+      },
+      "padim3d_sp": {
+        "file": "80f7760f65.npy",
+        "fg_score": 707.2276611328125,
+        "thr_90spec": 284.22763671875003
+      }
+    },
+    "picai": {
+      "manytasks3d": {
+        "file": "10780_1000796.npy",
+        "fg_score": 0.1142578125,
+        "thr_90spec": 0.11083984375
+      },
+      "patchcore3d_sp": {
+        "file": "10747_1000763.npy",
+        "fg_score": 25.17904281616211,
+        "thr_90spec": 23.191154861450197
+      },
+      "padim3d_sp": {
+        "file": "10133_1000135.npy",
+        "fg_score": 145.39234924316406,
+        "thr_90spec": 124.52559814453126
+      }
+    },
+    "pants": {
+      "manytasks3d": {
+        "file": "PanTS_00007552.npy",
+        "fg_score": 0.38671875,
+        "thr_90spec": 0.2185546875
+      },
+      "patchcore3d_sp": {
+        "file": "PanTS_00005336.npy",
+        "fg_score": 30.717103958129883,
+        "thr_90spec": 29.149794578552246
+      },
+      "padim3d_sp": {
+        "file": "PanTS_00003728.npy",
+        "fg_score": 110.40802764892578,
+        "thr_90spec": 71.39625778198243
+      }
+    },
+    "ctrate": {
+      "manytasks3d": {
+        "file": "train_12359_b_1.npy",
+        "fg_score": 0.9296875,
+        "thr_90spec": 0.287109375
+      },
+      "patchcore3d_sp": {
+        "file": "train_14388_d_2.npy",
+        "fg_score": 35.094783782958984,
+        "thr_90spec": 29.242799758911133
+      },
+      "padim3d_sp": {
+        "file": "train_11701_a_2.npy",
+        "fg_score": 259.3384704589844,
+        "thr_90spec": 110.96431732177734
+      }
+    }
+  }
+}

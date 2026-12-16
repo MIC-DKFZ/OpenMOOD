@@ -1,0 +1,38 @@
+cff-version: 1.2.0
+title: "OpenMOOD: From Synthetic Benchmarks to Clinical Reality in 3D Medical Anomaly Detection"
+message: "If you use OpenMOOD in your research, please cite the OpenMOOD paper and the underlying Anomalib framework."
+type: software
+license: Apache-2.0
+version: 1.0.0
+authors:
+  - given-names: David
+    family-names: Zimmerer
+    affiliation: German Cancer Research Center (DKFZ)
+  - given-names: Peter Maximilian
+    family-names: Full
+    affiliation: German Cancer Research Center (DKFZ)
+  - given-names: Fabian
+    family-names: Isensee
+    affiliation: German Cancer Research Center (DKFZ)
+  - given-names: Klaus
+    family-names: Maier-Hein
+    affiliation: German Cancer Research Center (DKFZ)
+repository-code: "https://github.com/MIC-DKFZ/OpenMOOD"
+references:
+  - type: article
+    title: "Anomalib: A Deep Learning Library for Anomaly Detection"
+    authors:
+      - given-names: Samet
+        family-names: Akcay
+      - given-names: Dick
+        family-names: Ameln
+      - given-names: Ashwin
+        family-names: Vaidya
+      - given-names: Barath
+        family-names: Lakshmanan
+      - given-names: Nilesh
+        family-names: Ahuja
+      - given-names: Utku
+        family-names: Genc
+    doi: "10.48550/arXiv.2202.08341"
+    year: 2022

@@ -1,0 +1,41 @@
+# OpenMOOD data, cache, and run outputs
+datasets/
+pre_trained/
+results/
+runs/
+raw/
+data/
+hf_cache/
+tmp*/
+
+# Virtual environments & Python artifacts
+.venv/
+venv/
+env/
+.python-version
+.env
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+build/
+dist/
+*.egg-info/
+.eggs/
+.pytest_cache/
+.coverage
+htmlcov/
+coverage.xml
+.mypy_cache/
+.ruff_cache/
+
+# Logs & experiment trackers
+lightning_logs/
+wandb/
+mlruns/
+*.log
+
+# Editors & OS
+.vscode/
+.idea/
+.DS_Store
