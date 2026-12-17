@@ -1,6 +1,6 @@
 # OpenMOOD: 3D Medical Unsupervised Anomaly Detection Benchmark
 
-OpenMOOD is a standalone, extensible 3D medical unsupervised anomaly detection (UAD) benchmark built on Anomalib, accompanying the MIDL 2027 paper *"OpenMOOD: From Synthetic Benchmarks to Clinical Reality in 3D Medical Anomaly Detection"* (Zimmerer, Full, Isensee, Maier-Hein).
+OpenMOOD is a standalone, extensible 3D medical unsupervised anomaly detection (UAD) benchmark built on Anomalib, accompanying the paper *"OpenMOOD: From Synthetic Benchmarks to Clinical Reality in 3D Medical Anomaly Detection"* (Zimmerer, Full, Isensee, Maier-Hein).
 
 It unifies:
 - **8 core CT/MRI cohorts** (`mood_brain`, `mood_abdom`, `bhsd`, `lidc`, `autopet`, `picai_v3`, `pants`, `ctrate_hemi_intact`) plus multi-modal and anatomical variants (`autopet_mm`, `picai_mm`, `pants_crop`, `ctrate_hemi_bilateral`).
