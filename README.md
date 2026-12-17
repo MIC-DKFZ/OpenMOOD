@@ -108,7 +108,7 @@ openmood sweep --suite core8 --executor lsf --queue gpu
 
 ## Paper Reproduction (`openmood reproduce-paper`)
 
-Regenerate all MIDL 2027 statistical analyses (Friedman + Nemenyi CD, patient-stratified bootstrap CIs and `P(top5)`, Holm-corrected paired DeLong & Wilcoxon tests), LaTeX/CSV/Markdown tables, figures, `benchmark_results.json`, and `report.html` directly from bundled paper reference statistics:
+Regenerate all statistical analyses (Friedman + Nemenyi CD, patient-stratified bootstrap CIs and `P(top5)`, Holm-corrected paired DeLong & Wilcoxon tests), LaTeX/CSV/Markdown tables, figures, `benchmark_results.json`, and `report.html` directly from bundled paper reference statistics:
 
 ```bash
 openmood reproduce-paper --from-reference --out-dir results/paper_repro
@@ -156,7 +156,7 @@ open_mood/
 │   ├── openmood/                  # Public package namespace & version
 │   └── anomalib/benchmark3d/      # CLI, runner, prepare, variants, audit, report, sweep, paper_repro, plugins
 ├── paper/
-│   ├── reference_stats/           # Bundled MIDL 2027 JSON statistics archive
+│   ├── reference_stats/           # Bundled JSON statistics archive
 │   └── scripts/                   # reliable_ranking.py, lesion_analysis.py, shortcut_probes.py
 └── tests/unit/                    # Unit & regression test suite
 ```
